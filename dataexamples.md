@@ -152,3 +152,16 @@ Example Product URL:
 Example Software: 
 Author Contact: 
 ```
+
+```
+Data Description: NZ Primary Land Parcels (Toitū Te Whenua LINZ)
+Data URL: https://data.linz.govt.nz/layer/50823-nz-primary-land-parcels/
+Data Licence: Creative Commons Attribution 4.0 International licence
+Example Title: PropBrief: free property checks by NZ address
+Example Description: A free web tool that shows public records for any NZ address: the LINZ parcel outline, plus district plan overlays, flood and earthquake-land mapping and council rating values where councils publish open data (Christchurch, Wellington, Auckland). Each fact carries its source, date and limits. Not a LIM, title search or valuation. Operated by Cloud Rhino Pty Ltd.
+Example Code URL:
+Example Code Licence:
+Example Product URL: https://propbrief.nz
+Example Software: Web application
+Author Contact: https://propbrief.nz/about
+```
